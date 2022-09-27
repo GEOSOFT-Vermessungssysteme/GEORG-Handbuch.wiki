@@ -159,6 +159,7 @@ Folgende Typen werden zur Zeit unterstützt:TextFormelAbfrage Wert/TextAbfrage C
 Schreiben Sie im Text des Textbausteins dazu einfach **@Suchwert_von@** bzw. **@Suchwert_bis@.**
 
 ![Tabelle](https://raw.githubusercontent.com/GEOSOFT-Vermessungssysteme/GEORG-Handbuch/main/grafiken/textbausteine/tabelle_vonbis1.gif)
+
 **Eintragung der Variable in den Formelposten "Tabelle"**
 
 
@@ -189,6 +190,7 @@ Bei den Textbausteinen für eine Artikelrechnung müssen besondere Vorgaben beac
 - Jedes abzurechnende Elemente muss im Text durch , eingefasst werden
 
 **Beispiel:**
+
 ![EPGP](https://raw.githubusercontent.com/GEOSOFT-Vermessungssysteme/GEORG-Handbuch/main/grafiken/textbausteine/epgp.gif)
 
 
