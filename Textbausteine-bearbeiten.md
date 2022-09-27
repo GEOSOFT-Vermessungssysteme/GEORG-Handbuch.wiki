@@ -139,11 +139,12 @@ Bei Textbausteinen des Typs "Einfach" besteht die Möglichkeit, den Textbaustein
 Um einen Textbaustein als "Textbaustein ohne Abfragedialog" zu deklarieren müssen Sie folgende Begrifflichkeit ans Ende der Textbaustein-Bezeichnung setzen: "**[ohneDlg]**". 
 
 
-![jo eh](https://raw.githubusercontent.com/GEOSOFT-Vermessungssysteme/GEORG-Handbuch/main/epgp.gif)
+![Einzelpreis Gesamtpreis](https://raw.githubusercontent.com/GEOSOFT-Vermessungssysteme/GEORG-Handbuch/main/epgp.gif)
+
 **\*Textbaustein "Einfach" mit dem "ohne Dialog"-Tag in der Bezeichnung.***
 
 
-<a name="tbsformel"></a>### Textbaustein Formel
+### Textbaustein Formel
 
 Mit Formeltextbausteinen können Sie eigene Textbausteine „programmieren“. Aufgrund der vielfältigen Möglichkeiten ist die Nutzung von Formeltextbausteinen recht komplex.
 Formeltextbausteine sollten nur von Benutzern nach einer entsprechenden Schulung durch GEOSOFT verändert werden!
