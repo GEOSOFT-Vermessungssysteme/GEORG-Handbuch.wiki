@@ -139,7 +139,7 @@ Bei Textbausteinen des Typs "Einfach" besteht die Möglichkeit, den Textbaustein
 Um einen Textbaustein als "Textbaustein ohne Abfragedialog" zu deklarieren müssen Sie folgende Begrifflichkeit ans Ende der Textbaustein-Bezeichnung setzen: "**[ohneDlg]**". 
 
 
-![Einzelpreis Gesamtpreis](https://github.com/GEOSOFT-Vermessungssysteme/GEORG-Handbuch/blob/main/grafiken/textbausteine/epgp.gif?raw=true)
+![EPGGP](https://raw.githubusercontent.com/GEOSOFT-Vermessungssysteme/GEORG-Handbuch/main/grafiken/textbausteine/epgp.gif?raw=true)
 
 **\*Textbaustein "Einfach" mit dem "ohne Dialog"-Tag in der Bezeichnung.***
 
@@ -158,7 +158,7 @@ Nachdem innerhalb des Fenster „Textbausteine bearbeiten“ ein TBS ausgewählt
 Folgende Typen werden zur Zeit unterstützt:TextFormelAbfrage Wert/TextAbfrage ComboboxAbfrage MultiplikatorAbfrage ProzentTabelle 1D / 2DBedingung IF / ELSE / END IFListe Start / Ende **Auftragsvariablen** In Textbausteinen können alle Schriftverkehrs-Auftragsvariablen verwendet werden.  Wichtig ist, dass diese mit **"@auftrag."**beginnenNachfolgend ein paar Beispiele:`@auftrag.auftragswert@@auftrag.auftragsarbeit@@auftrag.bodenwert@@auftrag,gebäudewert@` **Tabelle 1D / 2D** Bei Tabellen des Typs 1D bzw. 2D haben Sie die Möglichkeit sich zum Beispiel einen Wertebereich für den Bodenwert ausgeben zu lassen!
 Schreiben Sie im Text des Textbausteins dazu einfach **@Suchwert_von@** bzw. **@Suchwert_bis@.**
 
-(image: tabelle_vonbis1.gif)
+![Tabelle](https://raw.githubusercontent.com/GEOSOFT-Vermessungssysteme/GEORG-Handbuch/main/grafiken/textbausteine/tabelle_vonbis1.gif)
 **Eintragung der Variable in den Formelposten "Tabelle"**
 
 
@@ -189,7 +189,7 @@ Bei den Textbausteinen für eine Artikelrechnung müssen besondere Vorgaben beac
 - Jedes abzurechnende Elemente muss im Text durch , eingefasst werden
 
 **Beispiel:**
-(image: epgp.gif)
+![EPGP](https://raw.githubusercontent.com/GEOSOFT-Vermessungssysteme/GEORG-Handbuch/main/grafiken/textbausteine/epgp.gif)
 
 
 
@@ -206,7 +206,7 @@ Bei den Textbausteinen für eine Artikelrechnung müssen besondere Vorgaben beac
 
 **Beispiel:**
 
-(image: epgp2.gif)
+![Textbausteine bearbeiten](https://raw.githubusercontent.com/GEOSOFT-Vermessungssysteme/GEORG-Handbuch/main/grafiken/textbausteine/epgp2.gif)
 
 
 ### DIM Variablen
@@ -400,7 +400,7 @@ Erstellen Sie dazu Textbausteine deren Bezeichnungen mit folgenden Zeichen begin
 **Beispiel**
 
 Folgendes Beispiel zeigt, wie sich die unterschiedlichen Zwischensummen-Textbausteine in einer Rechnung verhalten.
-(image: zwischensummen_definition.jpg)
+![Zwischensummen](https://raw.githubusercontent.com/GEOSOFT-Vermessungssysteme/GEORG-Handbuch/main/grafiken/textbausteine/zwischensummen_definition.jpg)
  
 
 ### spezielle Überschriften
