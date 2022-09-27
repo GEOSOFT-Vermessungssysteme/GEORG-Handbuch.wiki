@@ -139,7 +139,7 @@ Bei Textbausteinen des Typs "Einfach" besteht die Möglichkeit, den Textbaustein
 Um einen Textbaustein als "Textbaustein ohne Abfragedialog" zu deklarieren müssen Sie folgende Begrifflichkeit ans Ende der Textbaustein-Bezeichnung setzen: "**[ohneDlg]**". 
 
 
-(image: epgp.gif)
+![jo eh](https://raw.githubusercontent.com/GEOSOFT-Vermessungssysteme/GEORG-Handbuch/main/epgp.gif)
 **\*Textbaustein "Einfach" mit dem "ohne Dialog"-Tag in der Bezeichnung.***
 
 
